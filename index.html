@@ -132,15 +132,13 @@
     <div class="avatar">🌸</div>
     <div>
       <h2>SAIKO AI</h2>
-      <p>مساعدتك الذكية ✨</p>
+  ( تابع قناة مطويري علي تيك توك:YAKO CREPYPASTA)✨</p>
     </div>
   </header>
 
   <main id="messages" aria-live="polite">
     <div class="message bot">
-      مرحبًا! أنا سايكو 💗
-      أنا هنا للدردشة معك.
-      كيف حالك اليوم؟
+      مساء زبادي كيف يمكنوني مساعدتك يا قمر سألني متشاء انا هنا لمساعدة بشر❤️🫪
     </div>
   </main>
 
@@ -197,8 +195,7 @@
 
       try {
         if (API_URL.startsWith("YOUR_BACKEND_URL")) {
-          throw new Error(
-            "واجهة الشات جاهزة، لكن خادم الذكاء الاصطناعي لم يُربط بعد."
+          chat normal"رد بشكل طبيعي بالعربيه"
           );
         }
 
@@ -211,14 +208,14 @@
         });
 
         if (!response.ok) {
-          throw new Error("تعذر الاتصال بالخادم (" +
+          chat normal ("متصل جيدا +
             response.status + ")");
         }
 
         const data = await response.json();
 
         if (typeof data.reply !== "string" || !data.reply.trim()) {
-          throw new Error("لم يصل رد صالح من الخادم.");
+          chat normal(متصل جيدا.");
         }
 
         history.push({
@@ -230,7 +227,7 @@
 
       } catch (error) {
         addMessage(
-          "عذرًا، لم أتمكن من الرد الآن. " + error.message,
+          "متصل جيدا " + normal.message,
           "bot"
         );
       } finally {
